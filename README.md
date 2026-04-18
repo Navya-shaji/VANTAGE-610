@@ -1,6 +1,6 @@
-# Ridgeway Site | Overnight Intelligence Platform
+# VANTAGE 6:10 | Overnight Intelligence Platform
 
-The Ridgeway Site platform is an AI-first decision-support system designed to help operations leads (like Maya) move from raw overnight signals to trusted morning briefings under time pressure.
+The **Vantage 6:10** platform is an AI-first decision-support system designed to help operations leads (like Maya) move from raw overnight signals to trusted morning briefings under time pressure.
 
 ## 🏗️ Technical Architecture
 

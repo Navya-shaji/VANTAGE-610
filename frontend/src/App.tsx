@@ -103,7 +103,7 @@ const App: React.FC = () => {
             <Shield className="w-5 h-5 text-accent-blue" />
           </div>
           <div>
-            <h1 className="text-lg font-bold text-white tracking-tight">RIDGEWAY SITE <span className="text-zinc-500 font-light font-mono ml-2 text-sm tracking-widest">/ 06:10 AM</span></h1>
+            <h1 className="text-lg font-bold text-white tracking-tight">VANTAGE 6:10 <span className="text-zinc-500 font-light font-mono ml-2 text-sm tracking-widest">/ 06:10 AM</span></h1>
           </div>
         </div>
 
@@ -388,7 +388,7 @@ const App: React.FC = () => {
                 <div className="flex items-center justify-between border-b-2 border-zinc-900 pb-8">
                     <div>
                         <div className="text-[10px] font-bold text-accent-blue uppercase tracking-[0.3em] mb-2">Internal Confidential / Morning Briefing</div>
-                        <h2 className="text-4xl font-extrabold text-zinc-900 tracking-tight italic">NIGHT OPS REPORT</h2>
+                        <h2 className="text-4xl font-extrabold text-zinc-900 tracking-tight italic">VANTAGE 6:10 REPORT</h2>
                         <div className="flex items-center gap-6 mt-4 text-sm font-mono text-zinc-500">
                             <span className="flex items-center gap-1.5"><Clock className="w-4 h-4" /> 06:10 AM REVIEW</span>
                             <span className="flex items-center gap-1.5"><UserCheck className="w-4 h-4" /> PREPARED BY: MAYA (AI ASSISTED)</span>
