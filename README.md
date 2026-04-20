@@ -1,6 +1,5 @@
 # VANTAGE 6:10 | Overnight Intelligence Platform
 
-![CI Status](https://github.com/Navya-shaji/VANTAGE-610/actions/workflows/main.yml/badge.svg)
 
 The **Vantage 6:10** platform is an AI-first decision-support system designed to help operations leads (like Maya) move from raw overnight signals to trusted morning briefings under time pressure.
 
