@@ -7,7 +7,6 @@ import {
   Navigation, 
   CheckCircle2, 
   Cpu, 
-  ChevronRight, 
   Clock,
   LayoutDashboard,
   FileText,

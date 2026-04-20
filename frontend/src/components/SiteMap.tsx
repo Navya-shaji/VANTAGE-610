@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { MapContainer, TileLayer, Marker, Popup, Polyline, Circle } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
@@ -25,7 +25,7 @@ interface SiteMapProps {
 const SiteMap: React.FC<SiteMapProps> = ({ events, dronePatrols, selectedEvent, onSelectEvent }) => {
   const center: [number, number] = [12.9716, 77.5946];
 
-  const getMarkerIcon = (type: string, severity: string) => {
+  const getMarkerIcon = (_type: string, severity: string) => {
     let color = '#3b82f6'; // Blue
     if (severity === 'HIGH') color = '#f43f5e'; // Rose
     if (severity === 'MEDIUM') color = '#f59e0b'; // Amber
